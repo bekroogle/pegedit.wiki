@@ -1,1 +1,1 @@
-Welcome to the pegedit wiki!
+# Welcome to the pegedit wiki!
