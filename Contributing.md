@@ -1,7 +1,8 @@
 # Contributing
+
 Really? _Great!_  
 
-I could use your help. I bit off more than I can chew with this, but every day, it becomes closer to being the tool I want to use to write my [PEG.js](http://pegjs.org) grammars.
+I could use your help. I bit off more than I can chew with this, but every day, it becomes closer to being the tool I want to use to write my [PEG.js](http://pegjs.org) grammars. On that note, I'd be glad to field any questions anyone has about the complex/screwy stack of tools involved or about anything related to contributing to this project. Just hit me up via email or Google hangouts: bekroogle@gmail.com.
 
 So, if you want to fix bugs, implement improvements/enhancements, just follow the normal pattern:
 
