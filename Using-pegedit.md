@@ -18,4 +18,4 @@ Editor specific settings, such as font size, apply to the editor which currently
 
 ## creating-a-pegjs-grammar
 
-## 
+## Viewing parser results
