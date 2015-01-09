@@ -27,3 +27,24 @@ Shortcut | Action
 ## creating-a-pegjs-grammar
 
 ## Viewing parser results
+
+### d3.js Graphic Tree Representation
+
+In order for pegedit to automatically generate a graphic representation of your parse tree using the d3.js library, you must adhere to a few conventions:
+
+* Your PEG must return a JavaScript object.
+* It must return a tree, not a forest _(i.e. it must not be wrapped in an array.)_
+* While your nodes are not limited with respect to fields, each must contain a`name ` field, which indicates the text to be shown in the tree, and a `children ` field--an array of child nodes.
+
+The following is a minimal example with a screen shot of its related tree:
+
+```javascript
+{
+  name: '+',
+  children: [
+    { name: '2' },
+    { name: '2' }
+  ]
+}
+```
+![Tree: +(2, 2)](http://i.imgur.com/SGJ3548.jpg?1)
