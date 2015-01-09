@@ -1,14 +1,13 @@
-# Using pegedit
-## Keyboard Shortcuts
+# Keyboard Shortcuts
 
-### Actions
+## Actions
 
 Shortcut | Action
 ---------|-------------
 `Ctrl-B` | Build Parser
 `Ctrl-P` | Parse
 
-### Navigation
+## Navigation
 
 Shortcut | Action| Notes
 ---------|-------------|-----
@@ -16,7 +15,7 @@ Shortcut | Action| Notes
  `Ctrl-Shift-2` | Switch to output tab 2| Tree View
  `Ctrl-Shift-3` | Switch to output tab 3| Console Output
 
-### Settings
+## Settings
 Editor specific settings, such as font size, apply to the editor which currently has focus. If no editor has focus, actions apply to both (all) editors.
 
 Shortcut | Action
@@ -24,11 +23,25 @@ Shortcut | Action
 `Ctrl-Shift-+` | Increase font size
 `Ctrl-Shift--` | Increase font size
 `Ctrl-,` | Ace editor settings dialog
-## creating-a-pegjs-grammar
+# creating-a-pegjs-grammar
 
-## Viewing parser results
+Coming soon (especially if you write it yourself!)
 
-### d3.js Graphic Tree Representation
+# Viewing parser results
+
+## Parser Output
+
+Coming soon (especially if you write it yourself!)
+
+## d3.js Graphic Tree Representation
+
+### Using the tree:
+
+The tree graphic created with d3.js can be panned and zoomed using the mouse or gestures on a touch-equipped device.
+
+Using the mouse, simply click and drag to pan: to zoom, you can use thy be scroll wheel, or double click (hold `shift ` when double clicking to zoom out.)
+
+### Generating a tree:
 
 In order for pegedit to automatically generate a graphic representation of your parse tree using the d3.js library, you must adhere to a few conventions:
 
@@ -48,3 +61,7 @@ The following is a minimal example with a screen shot of its related tree:
 }
 ```
 ![Tree: +(2, 2)](http://i.imgur.com/SGJ3548.jpg?1)
+
+## Console Output
+
+Coming soon (especially if you write it yourself!)
