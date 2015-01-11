@@ -14,7 +14,7 @@ Shortcut | Action| Notes
  `Ctrl-Shift-1` | Switch to output tab 1 | Parser Output
  `Ctrl-Shift-2` | Switch to output tab 2| Tree View
  `Ctrl-Shift-3` | Switch to output tab 3| Console Output
-
+ `Ctrl-Shift-4` | Switch to output tab 4| Symbol Table View
 ## Settings
 Editor specific settings, such as font size, apply to the editor which currently has focus. If no editor has focus, actions apply to both (all) editors.
 
