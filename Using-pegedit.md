@@ -1,5 +1,6 @@
 # Keyboard Shortcuts
 
+For the default key bindings in the Ace editors, see: https://github.com/ajaxorg/ace/wiki/Default-Keyboard-Shortcuts
 ## Actions
 
 *Note: There is a [known issue](http://github.com/bekroogle/pegedit/issues/32) in that some of these keystrokes have native bindings and will not be overridden in some versions of Firefox.*
