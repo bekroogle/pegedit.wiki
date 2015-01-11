@@ -47,7 +47,7 @@ In order for pegedit to automatically generate a graphic representation of your 
 
 * Your PEG must return a JavaScript object.
 * It must return a tree, not a forest _(i.e. it must not be wrapped in an array.)_
-* While your nodes are not limited with respect to fields, each must contain a`name ` field, which indicates the text to be shown in the tree, and a `children ` field--an array of child nodes.
+* While your nodes are not limited with respect to fields, each must contain a`name ` field, which indicates the text to be shown in the tree, and a `children ` field--an array of child nodes. _Note: d3.js likes to add some fields to your nodes, such as `Parent `, `id` and `depth `, so you may want to refrain from using these field names for other purposes._
 
 The following is a minimal example with a screen shot of its related tree:
 
