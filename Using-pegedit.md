@@ -2,6 +2,8 @@
 
 ## Actions
 
+Note: There is a [known issue](http://github.com/bekroogle/pegedit/issues/32) in that some of these keystrokes have native bindings and will not be overridden in some versions of Firefox.
+
 Shortcut | Action
 ---------|-------------
 `Ctrl-B` | Build Parser
