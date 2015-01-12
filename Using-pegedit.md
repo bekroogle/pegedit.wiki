@@ -38,12 +38,6 @@ Coming soon (especially if you write it yourself!)
 
 ## d3.js Graphic Tree Representation
 
-### Using the tree:
-
-The tree graphic created with d3.js can be panned and zoomed using the mouse or gestures on a touch-equipped device.
-
-Using the mouse, simply click and drag to pan: to zoom, you can use thy be scroll wheel, or double click (hold `shift ` when double clicking to zoom out.)
-
 ### Generating a tree:
 
 In order for pegedit to automatically generate a graphic representation of your parse tree using the d3.js library, you must adhere to a few conventions:
@@ -70,18 +64,39 @@ The following is a minimal example with a screen shot of its related tree:
 ```
 ![Tree: +(2, 2)](http://i.imgur.com/SGJ3548.jpg?1)
 
+### Using the tree:
+
 #### Navigating the tree
 
 The two current modes of tree navigation, which are dependent upon directives placed in your PEG.js initialization code are:
 
 * Zoom/pan
 * Collapsible
+* Cluster
 
-The zoom/pan method of navigation is the default. If you would like to override it (and choose the collapsible option), place the following command in your PEG.js initialization section:
+##### Zoom/pan
+
+The zoom/pan method of navigation is the default. In this mode, the tree graphic created with d3.js can be panned and zoomed using the mouse or gestures on a touch-equipped device.
+
+Using the mouse, simply click and drag to pan: to zoom, you can use thy be scroll wheel, or double click (hold shift when double clicking to zoom out.)
+
+##### Collapsible
+
+If you would like to override the default with the collapsible option, place the following command in your PEG.js initialization section:
 
 `pegedit_opts.treenav = "collapse";`
 
-If you have any intention of switching between the two, you should probably explicitly request the zoom mode when desired by using:
+In this mode, you can click on nodes to collapse all of their children. The tree diagram will be automatically resized to fill the space appropriately. 
+
+##### Cluster
+
+The cluster mode is activated by placing the following directive in your PEG.js initialization section:
+
+`pegedit_opts.treenav = "cluster";`
+
+The cluster mode is static (no collapsing, no zooming), but it has its links distorted so that all the leaves are next to each other on the bottom of the display. This can be useful when paying more attention to the tokens themselves, as opposed to their derivations.
+
+*Note: If you have any intention of switching between the two, you should probably explicitly request the zoom mode when desired by using:*
 
 `pegedit_opts.treenav = "zoom";`
 
