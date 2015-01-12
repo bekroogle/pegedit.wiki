@@ -3,4 +3,5 @@
  * [Keyboard shortcuts](https://github.com/bekroogle/pegedit/wiki/Using-pegedit#keyboard-shortcuts)
  * [Creating a PEG.js grammar](https://github.com/bekroogle/pegedit/wiki/Using-pegedit#creating-a-pegjs-grammar)
  * [Viewing parser results](https://github.com/bekroogle/pegedit/wiki/Using-pegedit#viewing-parser-results)
+   * [d3.js graphic tree representation](https://github.com/bekroogle/pegedit/wiki/Using-pegedit#d3js-graphic-tree-representation)
 * **[Contributing](https://github.com/bekroogle/pegedit/wiki/Contributing)**
