@@ -70,6 +70,23 @@ The following is a minimal example with a screen shot of its related tree:
 ```
 ![Tree: +(2, 2)](http://i.imgur.com/SGJ3548.jpg?1)
 
+#### Navigating the tree
+
+The two current modes of tree navigation, which are dependent upon directives placed in your PEG.js initialization code are:
+
+* Zoom/pan
+* Collapsible
+
+The zoom/pan method of navigation is the default. If you would like to override it (and choose the collapsible option), place the following command in your PEG.js initialization section:
+
+`pegedit_opts.treenav = "collapse";`
+
+If you have any intention of switching between the two, you should probably explicitly request the zoom mode when desired by using:
+
+`pegedit_opts.treenav = "zoom";`
+
+Otherwise, the previously defined option will remain in memory until the web page is reloaded, so simply deleting the collapse directive may not be enough.
+
 ## Console Output
 
 Coming soon (especially if you write it yourself!)
