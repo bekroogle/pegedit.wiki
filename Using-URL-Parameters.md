@@ -11,9 +11,9 @@ http://pegedit.cspotrun.org/?gistid=2c2d00ec4a11b5caaedc&peg_filename=nested_cur
 
 A brief discussion of the parameters and their legal values follows:
 
-
-
-* `gistid`: This the hexadecimal Gist ID. It can be found in the URL of the Gist in question. (In the example, this Gist is located at https://gist.github.com/bekroogle/2c2d00ec4a11b5caaedc).
-* `peg_filename`: This is the name of a file to load into the PEG editor. It must name a file that exists in the specified Gist.
-* `source_filename`: This is the name of a file to load into the Source editor. It must name a file that exists in the specified Gist.
-* `active_tab`: This chooses one of the output tabs to be active when the page loads. 
+Parameter | Legal Values | Description
+----------|--------------|------------
+`gistid`  | This the hexadecimal Gist ID. It can be found in the URL of the Gist in question. | Loads the first file of the specified Gist unless a specific file is specified (see `peg_filename`).
+`peg_filename` | It must name a file that exists in the specified Gist. | This is the name of a file to load into the PEG editor.
+`source-filename` | It must name a file that exists in the specified Gist. | This is the name of a file to load into the Source editor.
+`active_tab` | `treeview`, `consoleview`, `symboltableview` | This chooses one of the output tabs to be active when the page loads. _Note: There is no parameter value that activates the Parser output tab since it is active by default._
